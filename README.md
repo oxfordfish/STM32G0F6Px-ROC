@@ -27,6 +27,20 @@ An ROC board designed to improve the performance of an RO system using STM32 and
 
 ---
 
+## ⚙️ System Functions & Peripherals
+
+* **Input Voltage:** $24\text{V DC}$ main power supply (stepped down to $3.3\text{V}$ for logic).
+* **Actuator Control (Low-Side MOSFET Drivers):**
+  * **Inlet Solenoid:** Controls feedwater inflow to the RO membrane.
+  * **Flush Solenoid:** Handles periodic high-pressure membrane flushing.
+  * **Booster Pump:** Drives high-pressure water delivery through the filter stages.
+* **Sensor Inputs (Filtered & Conditioned):**
+  * **High-Pressure Switch:** Detects full tank pressure to shut down pumping.
+  * **Low-Pressure Switch:** Detects water feed loss to prevent pump dry-running.
+  * **TDS Sensor:** Measures Total Dissolved Solids / water purity output.
+  
+---
+
 ## 📂 Repository Structure
 
 ```text
