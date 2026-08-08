@@ -1,0 +1,23 @@
+# --- KiCad temporary & local files ---
+*.lck
+*.kicad_prl
+*-backups/
+*.tmp
+*_old
+
+# --- STM32CubeIDE / ARM GCC Build Outputs ---
+/firmware/Debug/
+/firmware/Release/
+*.o
+*.su
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+
+# --- System junk ---
+.DS_Store
+Thumbs.db
+.history/
+**/.history/
