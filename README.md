@@ -63,4 +63,8 @@ ro-system/
 │   └── ro-system.ioc
 │
 └── docs/                     
-    └── ro-system.png
+    ├── ro-system.png
+    ├── mcu_and_terminals.png
+    ├── schematic.pdf
+    └── switching_regulator.png
+    
